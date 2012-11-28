@@ -1,8 +1,9 @@
-# Layout
+## Layout
+
 * [[Purpose and info]]
 * The grid
 * Template language
 
-# Transitions and layers
+## Transitions and layers
 
-# Navigation
+## Navigation
