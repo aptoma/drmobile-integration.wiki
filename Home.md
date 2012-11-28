@@ -1,5 +1,5 @@
 # Layout
-* Purpose and info
+* [[Purpose and info]]
 * The grid
 * Template language
 
