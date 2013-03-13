@@ -1,3 +1,7 @@
+## Getting started
+
+* [[Building your first template]]
+
 ## Layout
 
 * [[Purpose and info]]
