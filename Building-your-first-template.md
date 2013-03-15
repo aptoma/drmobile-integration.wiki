@@ -30,6 +30,7 @@ It's a grid. Nothing more, nothing less. Only used on the parent element.
 
 ####alf-cols-2####
 This grid has 2 columns. You can use any number of columns: alf-cols-3, alf-cols-4, etc.
+
 Only used on the parent element.
 
 ####alf-col-1 & alf-col-2####
@@ -52,6 +53,7 @@ This tells the column to expand to fill the available height. It's inspired by t
 This will make the column span across 2 columns. You can span any column across any number of columns: alf-colspan-2, alf-colspan-3, alf-colspan-4, etc.
 
 The grid above would look something like this:
+
 ![2 column grid with colspan-2](gfx/colspan2.jpg)
 
 The blue column is the first child element of the grid. Red is the second element, and the green one is the last child in the grid.
