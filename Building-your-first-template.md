@@ -25,23 +25,20 @@ We'll start by creating a simple 2-column grid.
 
 This introduces a lot of reserved class names. We'll go through them step by step.
 
-###Classes used on the main element###
-
 ####alf-grid####
-It's a grid. Nothing more, nothing less.
+It's a grid. Nothing more, nothing less. Only used on the parent element.
 
 ####alf-cols-2####
-This grid has 2 columns. You can use any number of columns: alf-cols-*3*, alf-cols-**4**, etc.
-
-###Classes used on columns###
+This grid has 2 columns. You can use any number of columns: alf-cols-3, alf-cols-4, etc.
+Only used on the parent element.
 
 ####alf-col-1 & alf-col-2####
-This element is in the first column. You can put an element in any column: alf-col-**1**, alf-col-**2**, alf-col-**3**, etc.
+This element is in the first column. You can put an element in any column: alf-col-1, alf-col-2, alf-col-3, etc.
 
 ####alf-flex####
 This tells the column to expand to fill the available height. It's inspired by the `flex` property in the [CSS specification](https://developer.mozilla.org/en-US/docs/CSS/flex).
 
-We'll continue with a slightly more complex grid.
+###Spanning columns###
 
 ```html
 <div class="alf-grid alf-cols-2">
@@ -51,10 +48,8 @@ We'll continue with a slightly more complex grid.
 </div>
 ```
 
-This introduces one new class:
-
 ####alf-colspan-2####
-This will make the column span across 2 columns. You can span any column across any number of columns: alf-colspan-**2**, alf-colspan-**3**, alf-colspan-**4**, etc.
+This will make the column span across 2 columns. You can span any column across any number of columns: alf-colspan-2, alf-colspan-3, alf-colspan-4, etc.
 
 The grid above would look something like this:
 ![2 column grid with colspan-2](gfx/colspan2.jpg)
@@ -78,7 +73,7 @@ The markup should have the same order as the columns. So a more advanced grid wi
     <div class="alf-col-3 alf-flex">Start at column 3 and fill the remaining height</div>
 
     <!-- Column 3 done. Column 4 next. -->
-    <div class="alf-col-4 alf-flex">Start at column 3 and fill the remaining height</div>
+    <div class="alf-col-4 alf-flex">Start at column 4 and fill the remaining height</div>
 
     <!-- Column 4 done. Column 5 next. -->
     <div class="alf-col-5 alf-flex"></div>
