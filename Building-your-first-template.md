@@ -12,7 +12,7 @@ PS: We recommend listening to [this track](http://open.spotify.com/track/5z9v299
 
 ## The markup
 
-All class names in use by ALF are prefixed by **alf-**.
+Note: all class names in use by ALF are prefixed with **alf-**
 
 We'll start by creating a simple 2-column grid.
 
@@ -31,7 +31,7 @@ This introduces a lot of reserved class names. We'll go through them step by ste
 It's a grid. Nothing more, nothing less.
 
 ####alf-cols-2####
-This grid has 2 columns. You can use any number of columns: alf-cols-**3**, alf-cols-**4**, etc.
+This grid has 2 columns. You can use any number of columns: alf-cols-*3*, alf-cols-**4**, etc.
 
 ###Classes used on columns###
 
@@ -60,3 +60,27 @@ The grid above would look something like this:
 ![2 column grid with colspan-2](gfx/colspan2.jpg)
 
 The blue column is the first child element of the grid. Red is the second element, and the green one is the last child in the grid.
+
+###Build it column by column###
+The markup should have the same order as the columns. So a more advanced grid with 5 columns and several colspans could look like this:
+
+```html
+<div class="alf-grid alf-cols-5">
+    <!-- Start with column 1 -->
+    <div class="alf-col-1 alf-colspan-5">Start at column 1 and span across all 5 columns</div>
+    <div class="alf-col-1 alf-flex">Start at column 1 and fill the available height (alf-flex)</div>
+
+    <!-- Column 1 done. Column 2 next. -->
+    <div class="alf-col-2 alf-colspan-2">Start at column 2 and span across 2 columns</div>
+    <div class="alf-col-2 alf-flex">Start at column 2 and fill the remaining height</div>
+
+    <!-- Column 2 done. Column 3 next. -->
+    <div class="alf-col-3 alf-flex">Start at column 3 and fill the remaining height</div>
+
+    <!-- Column 3 done. Column 4 next. -->
+    <div class="alf-col-4 alf-flex">Start at column 3 and fill the remaining height</div>
+
+    <!-- Column 4 done. Column 5 next. -->
+    <div class="alf-col-5 alf-flex"></div>
+</div>
+```
