@@ -76,6 +76,6 @@ The markup should have the same order as the columns. So a more advanced grid wi
     <div class="alf-col-4 alf-flex">Start at column 4 and fill the remaining height</div>
 
     <!-- Column 4 done. Column 5 next. -->
-    <div class="alf-col-5 alf-flex"></div>
+    <div class="alf-col-5 alf-flex">Start at column 5 and fill the remaining height</div>
 </div>
 ```
