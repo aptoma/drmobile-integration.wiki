@@ -1,5 +1,6 @@
 ## Getting started
 
+* [[Glossary]]
 * [[Building your first template]]
 
 ## Layout
