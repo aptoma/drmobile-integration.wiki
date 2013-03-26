@@ -23,6 +23,7 @@
 ## ALF HTML
 
 This is an example of the article HTML that needs to be present in `contents.source`.
+For the sake of this example, we've only included parts of this article.
 
 ```html
 <article class="template-article-default section-reportasje" data-map="article">
@@ -93,3 +94,15 @@ This is an example of the article HTML that needs to be present in `contents.sou
     <p><strong>LAURBÆRKRANS PÅ HAVET:</strong> Selv om det kanskje var lite doping i norsk sykkel på 1950-tallet, var det nok av kameraderi, ifølge Berg.</p>
 </article>
 ```
+
+## Building blocks
+
+An article is broken down into two types of elements:
+ * Figure
+ * Block
+
+A **figure** is an element that can be gived a specific position inside a template. They will not be used unless a template makes room for it.
+Typical examples of figures are images, videos, twitter searches, etc. Figures should also contains all the different variations of the same element. E.g. the same image, but in large, medium and small sizes. The template chooses which one of these to use.
+
+A **block** is an element that flows through the different columns or **regions** on a page. These elements flow in the same order as they appear in the original article. When there's no more room in a column, it simply flows into the next one.
+Typical examples of blocks are paragraphs, factboxes, quotes, etc.
