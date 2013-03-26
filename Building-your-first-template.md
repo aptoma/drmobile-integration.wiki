@@ -22,6 +22,9 @@ We'll start by creating a simple 2-column grid.
     <div class="alf-col-2 alf-flex"></div>
 </div>
 ```
+**Preview**
+
+![Simple 2-column grid](gfx/simple2col.jpg)
 
 This introduces a lot of reserved class names. We'll go through them step by step.
 
