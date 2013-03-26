@@ -1,0 +1,2 @@
+A **figure** is an element that can be gived a specific position inside a template. They will not be used unless a template makes room for it.
+Typical examples of figures are images, videos, twitter searches, etc. Figures should also contains all the different variations of the same element. E.g. the same image, but in large, medium and small sizes. The template chooses which one of these to use.
