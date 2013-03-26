@@ -24,7 +24,7 @@ We'll start by creating a simple 2-column grid.
 ```
 **Preview**
 
-![Simple 2-column grid](gfx/simple2col.jpg)
+(Preview this grid here)[grids.html#cols2-simple]
 
 This introduces a lot of reserved class names. We'll go through them step by step.
 
@@ -51,15 +51,10 @@ This tells the column to expand to fill the available height. It's inspired by t
     <div class="alf-col-2 alf-flex"></div>
 </div>
 ```
+(Preview this grid here)[grids.html#cols2-colspan2-top]
 
 ####alf-colspan-2####
 This will make the column span across 2 columns. You can span any column across any number of columns: alf-colspan-2, alf-colspan-3, alf-colspan-4, etc.
-
-The grid above would look something like this:
-
-![2 column grid with colspan-2](gfx/2col-colspan2.jpg)
-
-The blue column is the first child element of the grid. Red is the second element, and the green one is the last child in the grid.
 
 ###Build it column by column###
 The markup should have the same order as the columns. So a more advanced grid with 5 columns and several colspans could look like this:
@@ -84,3 +79,6 @@ The markup should have the same order as the columns. So a more advanced grid wi
     <div class="alf-col-5 alf-flex">Start at column 5 and fill the remaining height</div>
 </div>
 ```
+(Preview this grid here)[grids.html#cols5]
+
+You can see many more (examples of grids here)[grids.html#cols5]
