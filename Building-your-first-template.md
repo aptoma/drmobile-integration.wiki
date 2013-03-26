@@ -57,7 +57,7 @@ This will make the column span across 2 columns. You can span any column across 
 
 The grid above would look something like this:
 
-![2 column grid with colspan-2](gfx/colspan2.jpg)
+![2 column grid with colspan-2](gfx/2col-colspan2.jpg)
 
 The blue column is the first child element of the grid. Red is the second element, and the green one is the last child in the grid.
 
