@@ -22,7 +22,6 @@ We'll start by creating a simple 2-column grid.
     <div class="alf-col-2 alf-flex"></div>
 </div>
 ```
-**Preview**
 
 [Preview this grid here](http://aptoma.github.com/drmobile.integration/grids.html#cols2-simple)
 
