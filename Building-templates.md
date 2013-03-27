@@ -76,7 +76,7 @@ The template:
 <div data-map="article" class="alf-template alf-grid alf-cols-2">
     <div class="alf-col-1 alf-colspan-2 alf-container" data-map="title"></div>
     <div class="alf-col-1 alf-flex alf-region"></div>
-    <div class="alf-col-2 alf-flex alf-container" data-map="3x4-small"></div>
+    <div class="alf-col-2 alf-flex alf-container" data-map="4x3-small"></div>
 </div>
 ```
 
