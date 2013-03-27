@@ -41,9 +41,9 @@ Say we're applying this template to an article with this content:
 </article>
 ```
 
-ALF will find the matching containers and figures first, then it'll flow the blocks through the region untill they're all filled, or we run out of content.
+ALF will find the matching [containers](Container) and [figures](Figure) first, then it'll flow the [blocks](Block) through the [regions](Region) untill they're all filled, or we run out of content.
 
-The result would be something like this:
+The result will look something like this:
 
 ```html
 <div data-map="article" class="alf-template alf-grid alf-cols-2">
