@@ -53,10 +53,11 @@ This tells the column to expand to fill the available height. It's inspired by t
 ```
 
 ####alf-colspan-2####
-This will make the column span across 2 columns. You can span any column across any number of columns: `alf-colspan-2`, `alf-colspan-3`, `alf-colspan-4`, etc.
+This will make the column span across 2 columns.
+<br/>You can span any column across any number of columns: `alf-colspan-2`, `alf-colspan-3`, `alf-colspan-4`, etc.
 
 ###Build it column by column###
-The markup should have the same order as the columns. So a more advanced grid with 5 columns and several colspans could look like this:
+The markup should have the same order as the columns. A more advanced grid with 5 columns and several colspans could look like this:
 
 [Preview](http://aptoma.github.com/drmobile.integration/grids.html#cols5)
 ```html
