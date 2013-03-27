@@ -44,7 +44,7 @@ This tells the column to expand to fill the available height. It's inspired by t
 ###Spanning columns###
 
 [Preview](http://aptoma.github.com/drmobile.integration/grids.html#cols2-colspan2-top)
-<iframe src="http://aptoma.github.com/drmobile.integration/grids.html#cols2-colspan2-top" width="315" height="236" border="0">
+<iframe src="http://aptoma.github.com/drmobile.integration/grids.html#cols2-colspan2-top" width="315" height="236" border="0"></iframe>
 ```html
 <div class="alf-grid alf-cols-2">
     <div class="alf-col-1 alf-colspan-2"></div>
