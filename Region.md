@@ -7,8 +7,10 @@ Regions are elements used in [templates](Building templates) to contain [blocks]
 Lets say that the article we're importing contains the following [blocks](Blocks):
 
 ```html
-<p>I am a block</p>
-<blockquote>I am a block as well</blockquote>
+<article>
+    <p>I am a block</p>
+    <blockquote>I am a block as well</blockquote>
+</article>
 ```
 
 A template with regions will look something like this:
