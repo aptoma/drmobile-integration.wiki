@@ -80,3 +80,5 @@ The markup should have the same order as the columns. A more advanced grid with 
 ```
 
 You can see many more [examples of grids here](http://aptoma.github.com/drmobile.integration/grids.html)
+
+[Continue reading about building templates](Building-templates)
