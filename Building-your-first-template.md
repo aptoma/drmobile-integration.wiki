@@ -30,13 +30,13 @@ This introduces a lot of reserved class names. We'll go through them step by ste
 It's a grid. Nothing more, nothing less. Only used on the parent element.
 
 ####alf-cols-2####
-This grid has 2 columns. You can use any number of columns: alf-cols-3, alf-cols-4, etc.
+This grid has 2 columns. You can use any number of columns: alf-cols-<strong>3</strong>, alf-cols-<strong>4</strong>, etc.
 
 Only used on the parent element.
 
 ####alf-col-1 & alf-col-2####
 These elements are in the first and second columns.
-<br/>You can put an element in any column: alf-col-1, alf-col-2, alf-col-3, etc.
+<br/>You can put an element in any column: alf-col-<strong>1</strong>, alf-col-<strong>2</strong>, alf-col-<strong>3</strong>, etc.
 
 ####alf-flex####
 This tells the column to expand to fill the available height. It's inspired by the `flex` property in the [CSS specification](https://developer.mozilla.org/en-US/docs/CSS/flex).
@@ -53,7 +53,7 @@ This tells the column to expand to fill the available height. It's inspired by t
 ```
 
 ####alf-colspan-2####
-This will make the column span across 2 columns. You can span any column across any number of columns: alf-colspan-2, alf-colspan-3, alf-colspan-4, etc.
+This will make the column span across 2 columns. You can span any column across any number of columns: alf-colspan-<strong>2</strong>, alf-colspan-<strong>3</strong>, alf-colspan-<strong>4</strong>, etc.
 
 ###Build it column by column###
 The markup should have the same order as the columns. So a more advanced grid with 5 columns and several colspans could look like this:
