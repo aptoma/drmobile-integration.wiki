@@ -98,5 +98,7 @@ For the sake of this example, we've only included parts of this article.
 ## Building blocks
 
 An article is broken down into two types of elements:
- * [[Figure]]
- * [[Block]]
+ * [Figures](Figure) which are placed inside [containers](Container)
+ * [Blocks](Block) which are placed inside [regions](Region)
+
+ [Read more about building templates](Building-templates)
