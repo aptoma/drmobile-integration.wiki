@@ -1,6 +1,6 @@
 ## Requirements
 
-Before reading this you should read the docs for [building grids](Building grids), and have basic knowledge of the [article import format](Article-import-format).
+Before reading this you should read the docs for [building grids](Building grids), and you should know what [blocks](Block) and [figures](Figure) are.
 
 ## The markup
 
