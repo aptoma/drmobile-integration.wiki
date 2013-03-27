@@ -31,7 +31,7 @@ An image with variations (large and small) of the same element.
 </figure>
 ```
 
-The content inside each of these elements are entirely up to you. You can structure the markup in any way you'd like. E.g. you could add a div containing the image caption.
+The markup inside each of these elements is entirely up to you. E.g. you could add a div containing the image caption.
 
 ```html
 <figure>
