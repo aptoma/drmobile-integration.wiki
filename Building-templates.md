@@ -90,11 +90,11 @@ The article content:
     <p>A paragraph with lots of text</p>
     <p>A paragraph with lots of text</p>
     <p>A paragraph with lots of text</p>
-    <p>A paragraph with lots of text</p>
     <figure>
         <img data-map="4x3-large" width="1024" height="768" data-src="http://url/to/image.jpg" data-src-2x="http://url/to/image@2x.jpg" />
         <img data-map="4x3-small" width="460" height="345" data-src="http://url/to/image.jpg" data-src-2x="http://url/to/image@2x.jpg" />
     </figure>
+    <p>A paragraph with lots of text</p>
     <p>A paragraph with lots of text</p>
     <p>A paragraph with lots of text</p>
 </article>
