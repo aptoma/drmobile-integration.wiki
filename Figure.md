@@ -31,7 +31,10 @@ An image with variations (large and small) of the same element.
 </figure>
 ```
 
-The markup inside each of these elements is entirely up to you. E.g. you could add a div containing the image caption.
+All `<img>` tags should use `data-src` and optionally `data-src-2x` instead of using `src`.
+This is to prevent accidentally loading images that are not in use. ALF will also detect the **device pixel ratio** and pick the appropriate image (retina or not).
+
+Other than images, the markup inside each of these elements is entirely up to you. E.g. you could add a div containing the image caption.
 
 ```html
 <figure>
