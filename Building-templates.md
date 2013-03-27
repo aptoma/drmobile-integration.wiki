@@ -25,7 +25,7 @@ ALF will detect what template that matches best for each page, based on the cont
 </div>
 ```
 
-Say we're applying this template to an article with this content:
+Say we're applying the above template to an article with this content:
 
 ```html
 <article>
@@ -66,3 +66,61 @@ The result will look something like this:
     </div>
 </div>
 ```
+
+
+###Example with an image###
+
+The template:
+
+```html
+<div data-map="article" class="alf-template alf-grid alf-cols-2">
+    <div class="alf-col-1 alf-colspan-2 alf-container" data-map="title"></div>
+    <div class="alf-col-1 alf-flex alf-region"></div>
+    <div class="alf-col-2 alf-flex alf-container" data-map="3x4-small"></div>
+</div>
+```
+
+The article content:
+
+```html
+<article>
+    <figure>
+        <h1 data-map="title">Title of the article</h1>
+    </figure>
+    <p>A paragraph with lots of text</p>
+    <p>A paragraph with lots of text</p>
+    <p>A paragraph with lots of text</p>
+    <p>A paragraph with lots of text</p>
+    <figure>
+        <img data-map="4x3-large" width="1024" height="768" data-src="http://url/to/image.jpg" data-src-2x="http://url/to/image@2x.jpg" />
+        <img data-map="4x3-small" width="460" height="345" data-src="http://url/to/image.jpg" data-src-2x="http://url/to/image@2x.jpg" />
+    </figure>
+    <p>A paragraph with lots of text</p>
+    <p>A paragraph with lots of text</p>
+</article>
+```
+
+The result:
+
+```html
+<div data-map="article" class="alf-template alf-grid alf-cols-2">
+    <div class="alf-col-1 alf-colspan-2 alf-container" data-map="title">
+        <h1 data-map="title">Title of the article</h1>
+    </div>
+    <div class="alf-col-1 alf-flex alf-region">
+        <p>A paragraph with lots of text</p>
+        <p>A paragraph with lots of text</p>
+        <p>A paragraph with lots of text</p>
+        <p>A paragraph with lots of text</p>
+    </div>
+    <div class="alf-col-2 alf-flex alf-region">
+        <p>A paragraph with lots of text</p>
+        <p>A paragraph with lots of text</p>
+    </div>
+    <div class="alf-col-2 alf-flex alf-container" data-map="4x3-small">
+        <img data-map="4x3-small" width="460" height="345" src="http://url/to/image.jpg" />
+    </div>
+</div>
+```
+
+As you can see, the `4x3-large` version of the image is ignored since the template only targets `4x3-small`.
