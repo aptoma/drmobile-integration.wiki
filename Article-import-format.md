@@ -101,4 +101,4 @@ An article is broken down into two types of elements:
  * [Figures](Figure) which are placed inside [containers](Container)
  * [Blocks](Block) which are placed inside [regions](Region)
 
- [Read more about building templates](Building-templates)
+[Read more about building templates](Building-templates)
