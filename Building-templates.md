@@ -2,6 +2,8 @@
 
 Before reading this you should read the docs about [building grids](Building grids), and you should know what [blocks](Block) and [figures](Figure) are.
 
+PS: A template does not **have** to be a grid. E.g. a template with a large background image and an absolute positioned title above it, is not a grid.
+
 ## Overview
 
 The [article comes preformatted and structured](Article import format) in **[blocks](Block)** and **[figures](Figure)**.
