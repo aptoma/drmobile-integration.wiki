@@ -33,4 +33,4 @@ The resulting markup on the page will be:
 ```
 
 In this case all the elements fit inside a single region, which doesn't cause it to flow into the next one.
-<br/>In the real world a single region would usually not be enough, which would cause ALF to break up the overflowing element and place the overflow inside the next region on either the same page or the next page if all regions are filled on the current page.
+<br/>In the real world a single region is usually not enough, which would cause ALF to overflow the last block into the next region - either on the same page or to the first region on the next page if there's no space left on the current page.
