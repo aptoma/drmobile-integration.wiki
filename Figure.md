@@ -1,10 +1,12 @@
 ## Description
 
-A **figure** is an element that can be given a specific position inside a template. Templates are usually designed around these. They will not be used unless a template makes room for it. A figure is given a position in a template through a [container](Container).
+A **figure** is an element that can be given a specific position inside a template through a **[container](Container)**. Templates are usually designed around these. They will not be used unless a template makes room for it.
+
+A figure needs to be **mapped** by using the `data-map` attribute, so a `container` can target it. You can give it multiple names by separating them with a **space**.
 
 ## Examples
 
-Typical examples of figures are images, videos, twitter searches, etc. Figures should also contains all the different variations of the same element. E.g. the same image, but in large, medium and small sizes. The template chooses which one of these to use.
+Typical examples of figures are images, videos, twitter searches, etc. Figures also contains all the different variations of the same element. E.g. the same image, but in large, medium and small sizes. The template chooses which one of these to use.
 
 A title.
 
