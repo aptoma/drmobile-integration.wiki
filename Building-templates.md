@@ -6,7 +6,9 @@ Before reading this you should read the docs about [building grids](Building gri
 
 The [article comes preformatted and structured](Article import format) in **[blocks](Block)** and **[figures](Figure)**.
 
-When building a template you create [containers](Container) to target the [figures](Figure) and [regions](Region) to target the [blocks](Block) of the article.
+When building a template you create:
+ * [containers](Container) to target the [figures](Figure)
+ * [regions](Region) to target the [blocks](Block)
 
 ALF will detect what template that matches best for each page, based on the content of the article.
 
