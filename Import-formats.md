@@ -19,23 +19,23 @@ Content from the list and author URLs must adhere to the following structure:
 ```javascript
 [
     {
+        "contents": {
+            "title": "The Company Inc about to launch new mobile app"
+        },
         "meta": {
             "id": "10000001",
             "created": "Mon, 25 Feb 2013 23:59:14 +0100",
             "modified": "Wed, 27 Feb 2013 10:03:59 +0100"
-        },
-        "contents": {
-            "title": "The Company Inc about to launch new mobile app"
         }
     },
     {
+        "contents": {
+            "title": "Chairman at Company Inc: - Mobile publication is the future!"
+        },
         "meta": {
             "id": "10000002",
             "created": "Sun, 24 Feb 2013 21:05:50 +0100",
             "modified": "Wed, 27 Feb 2013 10:00:53 +0100"
-        }
-        "contents": {
-            "title": "Chairman at Company Inc: - Mobile publication is the future!"
         }
     }
     // etc
