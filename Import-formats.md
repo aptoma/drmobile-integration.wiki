@@ -1,4 +1,39 @@
-## The basic structure
+## Description
+
+LayoutPreview supports three different import feed sources; List URL, specific article URL and an optional author URL. All of them must have `application/json` as content type.
+
+The list URL is a list of all articles available for import, and the author URL a list of articles by the currently logged in user in LayoutPreview. The article URL is for the item selected from the import list in LayoutPreview.
+
+**E.g:**  
+List URL: yourdomain.com/feed/articles  
+Author URL: yourdomain.com/feed/articles?author={username}  
+Article URL: yourdomain.com/feed/articles?id={articleId}
+
+## List import format
+
+Content from both list URL and author URL must adhere to the following structure
+
+```javascript
+[
+    {
+        "id": "10000001",
+        "title": "The Company Inc about to launch new mobile app",
+        "created": "Mon, 25 Feb 2013 23:59:14 +0100",
+        "modified": "Wed, 27 Feb 2013 10:03:59 +0100"
+    },
+    {
+        "id": "10000002",
+        "title": "Chairman at Company Inc: - Mobile publication is the future!",
+        "created": "Sun, 24 Feb 2013 21:05:50 +0100",
+        "modified": "Wed, 27 Feb 2013 10:00:53 +0100"
+    },
+    etc
+]
+```
+
+## Article import format
+
+### The basic structure
 
 ```javascript
 {
