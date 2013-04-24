@@ -27,7 +27,7 @@ Content from both list URL and author URL must adhere to the following structure
         "created": "Sun, 24 Feb 2013 21:05:50 +0100",
         "modified": "Wed, 27 Feb 2013 10:00:53 +0100"
     },
-    etc
+    // etc
 ]
 ```
 
