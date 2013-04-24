@@ -1,14 +1,14 @@
 ## Description
 
 Each import source in LayoutPreview supports three different URLs:
- * 1 to list available articles
- * 1 to fetch a specific article
- * 1 to fetch articles for a specific user/author (typically the user currently logged in)
+ * To fetch a specific article
+ * To list available articles
+ * Optionally to fetch articles for a specific user/author (typically the user currently logged in)
 
 ### Examples
- * List URL: http://yourdomain.com/feed/articles  
- * Author URL: http://yourdomain.com/feed/articles?author={username}  
  * Article URL: http://yourdomain.com/feed/articles?id={articleId}
+ * List URL: http://yourdomain.com/feed/articles  
+ * Author URL: http://yourdomain.com/feed/articles?author={username}
 
 `{username}` and `{articleId}` will be replaced by the actual values of the user and the article being loaded/imported.
 
