@@ -1,32 +1,43 @@
 ## Description
 
-LayoutPreview supports three different import feed sources; List URL, specific article URL and an optional author URL. All of them must have `application/json` as content type.
+Each import source in LayoutPreview supports three different URLs:
+ * 1 to list available articles
+ * 1 to fetch a specific article
+ * 1 to fetch articles for a specific user/author (typically the user currently logged in)
 
-The list URL is a list of all articles available for import, and the author URL a list of articles by the currently logged in user in LayoutPreview. The article URL is for the item selected from the import list in LayoutPreview.
+### Examples
+ * List URL: http://yourdomain.com/feed/articles  
+ * Author URL: http://yourdomain.com/feed/articles?author={username}  
+ * Article URL: http://yourdomain.com/feed/articles?id={articleId}
 
-**E.g:**  
-List URL: yourdomain.com/feed/articles  
-Author URL: yourdomain.com/feed/articles?author={username}  
-Article URL: yourdomain.com/feed/articles?id={articleId}
+`{username}` and `{articleId}` will be replaced by the actual values of the user and the article being loaded/imported.
 
 ## List import format
 
-Content from both list URL and author URL must adhere to the following structure
+Content from the list and author URLs must adhere to the following structure:
 
 ```javascript
 [
     {
-        "id": "10000001",
-        "title": "The Company Inc about to launch new mobile app",
-        "created": "Mon, 25 Feb 2013 23:59:14 +0100",
-        "modified": "Wed, 27 Feb 2013 10:03:59 +0100"
+        "meta": {
+            "id": "10000001",
+            "created": "Mon, 25 Feb 2013 23:59:14 +0100",
+            "modified": "Wed, 27 Feb 2013 10:03:59 +0100"
+        },
+        "contents": {
+            "title": "The Company Inc about to launch new mobile app"
+        }
     },
     {
-        "id": "10000002",
-        "title": "Chairman at Company Inc: - Mobile publication is the future!",
-        "created": "Sun, 24 Feb 2013 21:05:50 +0100",
-        "modified": "Wed, 27 Feb 2013 10:00:53 +0100"
-    },
+        "meta": {
+            "id": "10000002",
+            "created": "Sun, 24 Feb 2013 21:05:50 +0100",
+            "modified": "Wed, 27 Feb 2013 10:00:53 +0100"
+        }
+        "contents": {
+            "title": "Chairman at Company Inc: - Mobile publication is the future!"
+        }
+    }
     // etc
 ]
 ```
