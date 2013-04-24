@@ -5,6 +5,6 @@ This document contains technical docs and how-to's for setting up, configuring, 
 ## Getting started
 
 * [[Glossary]]
-* [[Import format]]
+* [[Import formats]]
 * [[Building grids]]
 * [[Building templates]]
