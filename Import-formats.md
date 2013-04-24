@@ -10,7 +10,8 @@ Each import source in LayoutPreview supports three different URLs:
  * List URL: http://yourdomain.com/feed/articles  
  * Author URL: http://yourdomain.com/feed/articles?author={username}
 
-`{username}` and `{articleId}` will be replaced by the actual values of the user and the article being loaded/imported.
+`{username}` will be replaced by the username of the user logged in.    
+`{articleId}` will be replaced by the ID of the article being imported.
 
 ## List import format
 
