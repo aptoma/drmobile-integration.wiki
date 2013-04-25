@@ -15,7 +15,9 @@ Each import source in LayoutPreview supports three different URLs:
 
 ## List import format
 
-Content from the list and author URLs must adhere to the following structure:
+Content from the list and author URLs must adhere to the structure below.  
+Both `created` and `modified` follows the [RFC 2822 Date and Time Specification](http://tools.ietf.org/html/rfc2822#page-14)  
+Example format for CST: "EEE, DD MMM YYYY HH:mm:ss +01:00"
 
 ```javascript
 [
