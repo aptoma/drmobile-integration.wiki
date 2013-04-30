@@ -2,6 +2,8 @@
 
 Before reading this you should read the docs about [building grids](Building grids), and you should know what [blocks](Block) and [figures](Figure) are.
 
+After reading this, it's recommended to move on to [making templates interactive](Interactive templates).
+
 Note that a template does not **have** to be a grid. E.g. a template with a large background image and an absolute positioned title above it, is not a grid. The example below illustrates this. The template on the left is not a grid, while the one on the right is.
 
 ![Grid or not to grid](gfx/gridnogrid.jpg)
