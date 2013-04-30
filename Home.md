@@ -7,4 +7,4 @@ This document contains technical docs and how-to's for setting up, configuring, 
 * [[Glossary]]
 * [[Import formats]]
 * [[Building grids]]
-* [Getting started with templates](Getting-started-with-templates)
+* [Getting started with templates](Building templates|Getting started)
