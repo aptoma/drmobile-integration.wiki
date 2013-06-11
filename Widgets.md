@@ -1,8 +1,12 @@
+## Requirements
+
+Before reading this you should have a firm understanding of [containers](Container) and [figures](Figure).
+
 ## Overview
 
-To use video, twitter etc in the layout, you should use widgets. LayoutPreview doesn't really care what the content is in a figure as long as its usage (i.e data-map) is defined in the template. With that in mind, you may put a complete markup for a video inside a figure, but that way you'll lose the flexibility of widgets.
+A widget is a function used to enrich the contents of a container, i.e Twitter feed, video player, slideshow etc. The widget targets the placeholders used when desking an article in LayoutPreview. Hence the containers (or their underlying elements) have attributes used by the widget.
 
-In LayoutPreview, the widgets are placeholders when desking content. Hence thay have attributes used by the widget on the client.
+LayoutPreview doesn't really care what the content is in a figure as long as its usage (i.e data-map) is defined in the template. With that in mind, you may put a complete markup for a video inside a figure, but that way you'll lose the flexibility of widgets.
 
 ## Twitter example
 
@@ -40,7 +44,6 @@ function addTwitterFeed()
 	query = twitterContainer.attr('data-query');
 	url = 'https://search.twitter.com/search.json?rpp=25&result_type=recent&include_entities=true&q=' + query + '&callback=?';
 		
-	ClearTwitterContainer();
 	foreach(tweet in getTwitterData(url)){
 		addStyledTweetToTwitterContainer(tweet);
 	}
@@ -71,7 +74,7 @@ And the corresponding css class:
 }
 ```
 
-If you like, you can add a preview image for the video in the figure.
+If you like, you can use a preview image for the video in the figure.
 
 A figure with a preview image and a play button in the top, left corner:
 ```html
