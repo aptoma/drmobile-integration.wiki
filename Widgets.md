@@ -18,7 +18,7 @@ First we define the figure to be used in the template.
 </figure>
 ```
 
-Here we have created an empty placeholder with no functionality whatsoever. The `data-query` is used by the widget on the client to get the data from Twitter. If we had left out the `lp-widget-twitter` class, we would have gotten a turqoise box with the text "Widget" inside. You don't have to use the `alf-widget` class, but you'll get a quick start when creating new widgets until you create your own style. In this case, we want to style it a little with `lp-widget-twitter` in the css from the publication assets:
+Here we have created an empty placeholder with no functionality whatsoever. The `data-query` is used by the widget to get the data from Twitter. If we had left out the `lp-widget-twitter` class, we would have gotten a turqoise box with the text "Widget" inside. You don't have to use the `alf-widget` class, but you'll get a quick start when creating new widgets until you create your own styles. In this case, we want to style it a little with `lp-widget-twitter` in the css from the publication assets:
 
 ```css
 .alf-mode-preview .lp-widget-twitter {
@@ -35,7 +35,7 @@ Here we have created an empty placeholder with no functionality whatsoever. The 
 
 The `alf-mode-preview` is a class used on an all-encompassing element in the preview window. This element is not included when the article is compiled, so the twitter container will be devoid of the `lp-widget-twitter` styling when shown on the client.
 
-Pseudo code for a widget function using the figure above, would be something like this:
+**Pseudo code** for a widget function using the figure above, would be something like this:
 
 ```javascript
 function addTwitterFeed()
@@ -54,7 +54,7 @@ function addTwitterFeed()
 
 The video figure is quite similar to the twitter figure, but the widget will probably be a little more complex depending on your needs.
 
-A figure with a play-button using ´data-video-id´ as attribute for the widget:
+A figure with a play-button using `data-video-id` as attribute for the widget:
 
 ```html
 <figure>
@@ -100,7 +100,7 @@ And the css:
 ```
 Here as well, we use alf-mode-preview to prevent the play button in the span to be shown on the client.
 
-Pseudo code for the client widget:
+**Pseudo code** for the client widget:
 
 ```javascript
 function addVideoPlayer(){
@@ -110,7 +110,7 @@ function addVideoPlayer(){
 	videoId = videoContainer.attr('data-video-id');
 	videoUrl = "http://youdomain.com/video/play?id=" + videoId;
 	
-	CreateOverlayForPreviewImage();
+	CreateOverlayForPreviewImage(previewImage);
 	AddVideoTapEvent(videoUrl);
 }
 ```
