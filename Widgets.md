@@ -108,7 +108,7 @@ function addVideoPlayer(){
 	previewImage = videoContainer.getElement('video-preview-image');
 	
 	videoId = videoContainer.attr('data-video-id');
-	videoUrl = "http://youdomain.com/video/play?id=" + videoId;
+	videoUrl = "http://yourdomain.com/video/play?id=" + videoId;
 	
 	CreateOverlayForPreviewImage(previewImage);
 	AddVideoTapEvent(videoUrl);
