@@ -14,7 +14,7 @@ Note: all class names in use by ALF are prefixed with **alf-**
 
 We'll start by creating a simple 2-column grid.
 
-[Preview](http://aptoma.github.com/drmobile.integration/grids.html#cols2-simple)
+[Preview](http://aptoma.github.com/drmobile-integration/grids.html#cols2-simple)
 ```html
 <div class="alf-grid alf-cols-2">
     <div class="alf-col-1 alf-flex"></div>
@@ -41,7 +41,7 @@ This tells the column to expand to fill the available height. It's inspired by t
 
 ###Spanning columns###
 
-[Preview](http://aptoma.github.com/drmobile.integration/grids.html#cols2-colspan2-top)
+[Preview](http://aptoma.github.com/drmobile-integration/grids.html#cols2-colspan2-top)
 ```html
 <div class="alf-grid alf-cols-2">
     <div class="alf-col-1 alf-colspan-2"></div>
@@ -57,7 +57,7 @@ This will make the column span across 2 columns.
 ###Build it column by column###
 The markup should have the same order as the columns. A more advanced grid with 5 columns and several colspans could look like this:
 
-[Preview](http://aptoma.github.com/drmobile.integration/grids.html#cols5)
+[Preview](http://aptoma.github.com/drmobile-integration/grids.html#cols5)
 ```html
 <div class="alf-grid alf-cols-5">
     <!-- Start with column 1 -->
@@ -79,6 +79,6 @@ The markup should have the same order as the columns. A more advanced grid with 
 </div>
 ```
 
-You can see many more [examples of grids here](http://aptoma.github.com/drmobile.integration/grids.html)
+You can see many more [examples of grids here](http://aptoma.github.com/drmobile-integration/grids.html)
 
 [Continue reading about building templates](Building-templates)
