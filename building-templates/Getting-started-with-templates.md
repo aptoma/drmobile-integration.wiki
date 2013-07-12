@@ -7,7 +7,6 @@ Before reading this you should read the docs about [building grids](Building gri
  * [Building your first templates](First templates)
  * [Templates for portrait (content flowing vertically)](Vertical templates)
  * [Making templates interactive and editable](Interactive templates)
- * [Using widgets in templates](Widgets)
  * [[Enabling fullscreen]]
  * [[Additional template features]]
 
