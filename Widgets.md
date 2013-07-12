@@ -1,4 +1,7 @@
-[Overview](Widgets#overview)
+- [Overview](Widgets#overview)
+- [HelloWorld: Using widgets in drmobile-integration](Widgets#helloworld-using-widgets-in-drmobile-integration)
+- [Twitter example with placeholder](Widgets#twitter-example)
+- [Video example with placeholder](Widgets#video-example)
 
 ## Requirements
 
@@ -6,9 +9,71 @@ Before reading this you should have a firm understanding of [containers](Contain
 
 ## Overview
 
-A widget is a function used to enrich the contents of a container, i.e Twitter feed, video player, slideshow etc. The widget targets the placeholders used when desking an article in LayoutPreview. Hence the containers (or their underlying elements) have attributes used by the widget.
+A widget is a function used to enrich the contents of a container, i.e Twitter feed, video player, slideshow etc. There are a couple of widgets which is a part of ALF and can be viewed directly in LayoutPreview, but you'll most likely want to make your own widgets for placeholders defined in figures. The widget targets the placeholders used when desking an article in LayoutPreview. Hence the containers (or their underlying elements) have attributes used by the widget.
 
 LayoutPreview doesn't really care what the content is in a figure as long as its usage (i.e data-map) is defined in the template. With that in mind, you may put a complete markup for a video inside a figure, but that way you'll lose the flexibility of widgets.
+
+## HelloWorld: Using widgets in drmobile-integration
+
+Widgets used to alter or enrich contents, are sent down as an argument to the Page object in the [renderPage function](https://github.com/aptoma/drmobile-integration/blob/master/index.html#L178). The widgets can be either an object with functions, or an array of widget objects, each with their own run() function. For both cases in the following examples, add ``widgets: widgets,`` to the javascript in index.html:
+
+```javascript
+renderPage: function (el, pageNum) {
+	var $el = $(el), page;
+
+	page = new Alf.layout.Page({
+		layer: this.pageLayer,
+		widgets: widgets,
+		assetsBaseUrl: assetsBaseUrl
+	});
+<snip>
+```
+
+### Widget as functions in an object
+Define a widget object with widget functionality in functions:
+```javascript
+widgets = {
+	'img': function (done) {
+		// Replace all images with a header
+		this.container.lockSize();
+		this.container.$el.empty().append('<h1>Hello world</h1>');
+		done();
+	},
+	'.placeholder': function (done) {
+		// Do something with elements with placeholder class
+		done();
+	}
+}
+```
+### Widgets as objects
+For easy maintainability, we recommend putting each widget in their own file, e.g **widgets/helloworld.js**:
+```javascript
+define('widgets/helloworld', ['alf'], function(Alf){
+    "use strict";
+    var $ = Alf.dom;
+
+    return {
+        selector: 'img',
+
+        run: function(done){
+            var container = this.container;
+            container.$el.empty();
+            container.$el.append('<h1>Hello world</h1>');
+            done();
+        }
+    };
+});
+```
+We then push our widget (and any other widgets) to the array:
+```javascript
+helloWorld = require('widgets/helloworld');
+anotherWidget = require('widgets/anotherone');
+
+var widgets = [];
+widgets.push(helloWorldWidget);
+widgets.push(anotherWidget);
+```
+
 
 ## Twitter example
 
