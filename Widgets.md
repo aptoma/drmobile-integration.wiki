@@ -29,7 +29,7 @@ renderPage: function (el, pageNum) {
 <snip>
 ```
 
-### Widget as functions in an object
+### Widgets as functions in an object
 Define a widget object with widget functionality in functions:
 ```javascript
 widgets = {
