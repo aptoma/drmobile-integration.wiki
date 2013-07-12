@@ -1,5 +1,6 @@
 - [Overview](Widgets#overview)
 - [HelloWorld - Using widgets in drmobile-integration](Widgets#helloworld---using-widgets-in-drmobile-integration)
+- [Slideshow/gallery built-in widget](Widgets#slideshowgallery-built-in-widget)
 - [Twitter example (with placeholder)](Widgets#twitter-example-with-placeholder)
 - [Video example (with placeholder)](Widgets#video-example-with-placeholder)
 
@@ -74,6 +75,63 @@ widgets.push(helloWorldWidget);
 widgets.push(anotherWidget);
 ```
 
+
+## Slideshow/gallery built-in widget
+
+The slideshow widget is a built-in widget in ALF, and will work in LayoutPreview without the use of a placeholder. The widget targets containers with the alf-slideshow class, and will use the underlying children as content in the slideshow. In the template, you need to have an alf-container (or alf-container-inline) mapped to the figure, as well as an an alf-container-fullscreen.
+
+Example template with a title and a slideshow:
+```xml
+<div data-map="article" class="alf-template iphone iphone-portrait" data-name="Gallery template with title"
+        data-media="(max-width: 1023px) and (min-height: 300px)">
+    <div class="alf-container" data-map="title"></div>
+    <div class="alf-container" data-map="4x3-small"></div>
+    <div class="alf-container-fullscreen" data-map="4x3-small"></div>
+</div>
+```
+
+Simple article source:
+```xml
+<article>
+	<figure>
+		<header data-map="title">This is a slideshow</header>
+	</figure>
+	<figure>
+		<div class="alf-slideshow" data-map="4x3-small">
+			<img width="460" height="345" data-src="http://yourdomain.com/firstimage_small.jpg" />
+			<img width="460" height="345" data-src="http://yourdomain.com/secondimage_small.jpg" />
+		</div>
+	</figure>
+</article>
+```
+You may have captions etc as well for the images as long as they are structured in each their own element directly under the one with the alf-slideshow class.
+
+Simple article with image and captions:
+```xml
+<article>
+	<figure>
+		<header data-map="title">This is a slideshow</header>
+	</figure>
+	<figure>
+		<div class="alf-slideshow" data-map="4x3-small">
+			<div>
+				<img width="460" height="345" data-src="http://yourdomain.com/firstimage_small.jpg" />
+				<div class="caption">This is a caption for the first image</div>
+			</div>
+		</div>
+		<div class="alf-slideshow" data-map="4x3-large">
+			<div>
+				<img width="1024" height="682" data-src="http://yourdomain.com/firstimage_large.jpg" />
+				<div class="caption">This is a caption for the first image</div>
+			</div>
+			<div>
+				<img width="1024" height="682" data-src="http://yourdomain.com/secondimage_large.jpg" />
+				<div class="caption">This is a caption for the second image</div>
+			</div>
+		</div>
+	</figure>
+</article>
+```
 
 ## Twitter example (with placeholder)
 
