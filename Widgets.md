@@ -118,14 +118,8 @@ Simple article with image and captions:
 				<img width="460" height="345" data-src="http://yourdomain.com/firstimage_small.jpg" />
 				<div class="caption">This is a caption for the first image</div>
 			</div>
-		</div>
-		<div class="alf-slideshow" data-map="4x3-large">
 			<div>
-				<img width="1024" height="682" data-src="http://yourdomain.com/firstimage_large.jpg" />
-				<div class="caption">This is a caption for the first image</div>
-			</div>
-			<div>
-				<img width="1024" height="682" data-src="http://yourdomain.com/secondimage_large.jpg" />
+				<img width="460" height="345" data-src="http://yourdomain.com/secondimage_small.jpg" />
 				<div class="caption">This is a caption for the second image</div>
 			</div>
 		</div>
