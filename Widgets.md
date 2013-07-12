@@ -1,7 +1,7 @@
 - [Overview](Widgets#overview)
-- [HelloWorld: Using widgets in drmobile-integration](Widgets#helloworld-using-widgets-in-drmobile-integration)
-- [Twitter example with placeholder](Widgets#twitter-example)
-- [Video example with placeholder](Widgets#video-example)
+- [HelloWorld - Using widgets in drmobile-integration](Widgets#helloworld---using-widgets-in-drmobile-integration)
+- [Twitter example (with placeholder)](Widgets#twitter-example-with-placeholder)
+- [Video example (with placeholder)](Widgets#video-example-with-placeholder)
 
 ## Requirements
 
@@ -13,7 +13,7 @@ A widget is a function used to enrich the contents of a container, i.e Twitter f
 
 LayoutPreview doesn't really care what the content is in a figure as long as its usage (i.e data-map) is defined in the template. With that in mind, you may put a complete markup for a video inside a figure, but that way you'll lose the flexibility of widgets.
 
-## HelloWorld: Using widgets in drmobile-integration
+## HelloWorld - Using widgets in drmobile-integration
 
 Widgets used to alter or enrich contents, are sent down as an argument to the Page object in the [renderPage function](https://github.com/aptoma/drmobile-integration/blob/master/index.html#L178). The widgets can be either an object with functions, or an array of widget objects, each with their own run() function. For both cases in the following examples, add ``widgets: widgets,`` to the javascript in index.html:
 
@@ -75,7 +75,7 @@ widgets.push(anotherWidget);
 ```
 
 
-## Twitter example
+## Twitter example (with placeholder)
 
 First we define the figure to be used in the template.
 ```html
@@ -117,7 +117,7 @@ function addTwitterFeed()
 }
 ```
 
-## Video example
+## Video example (with placeholder)
 
 The video figure is quite similar to the twitter figure, but the widget will probably be a little more complex depending on your needs.
 
