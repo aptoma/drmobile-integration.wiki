@@ -8,4 +8,4 @@ This document contains technical docs and how-to's for setting up, configuring, 
 * [[Import formats]]
 * [[Building grids]]
 * [[Building templates|Getting-started-with-templates]]
-* [Building and using widgets](Widgets)
+* [Using widgets](Widgets)
