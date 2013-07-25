@@ -114,7 +114,7 @@ widgets = {
 };
 ```
 
-You can add it as an object instead with a run-function if you like as shown in [the HelloWorld example](Widgets#helloworld---using-widgets-in-drmobile-integration)
+You can add it as an object instead with a run-function if you like as shown in [the HelloWorld example](Widgets#widgets-as-objects)
 
 ## Slideshow/gallery built-in widget
 
