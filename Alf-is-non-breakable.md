@@ -1,4 +1,6 @@
-Content flowing in an ``alf-region`` is breakable by default. This means that the content will be split over to the next region whenever the current region is filled to its limit, even if there's not a natural break in the content. If you want to force content not to be broken over several regions, you can set ``alf-is-non-breakable`` class on the element in question.
+Content flowing in an ``alf-region`` is splittable by default. This means that the content will be split over to the next region whenever the current region is filled to its limit, even if there's not a natural break in the content. If you want to force content not to be split over several regions, you can set ``alf-is-non-splittable`` class on the element in question.
+
+This feature should be used with caution. If there's no room in any ``alf-region`` in any of the available templates for the entire content specified as ``alf-is-non-splittable``, no further content will be displayed in any regions.
 
 ## Examples
 
@@ -17,7 +19,7 @@ This content will flow in an ``alf-region``, but the second paragraph will be mo
 <p>
    This is a really, really, really, really long text and will fill out most of a region.
 </p>
-<p class="alf-is-non-breakable">
+<p class="alf-is-non-splittable">
    This paragraph is also super long, so there's not room for all of it in the same region as the previous paragraph.
 </p>
 ```
