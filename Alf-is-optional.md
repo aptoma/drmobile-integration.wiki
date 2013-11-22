@@ -2,7 +2,7 @@ All containers defined in a template needs to have a corresponding figure in the
 
 ## Examples
 
-Template that requires both a ``title`` and a ``4x3-large`` figure to be present in the source article. If the source has several ``4x3-large`` figures, the first one is used:
+Template that requires both a ``title`` and a ``4x3-large`` figure to be present in the source article.
 ```xml
 <div data-map="article" class="alf-template" data-name="Test 1" data-media="(min-width: 1024px) and (min-height: 748px)">
     <div class="alf-container" data-map="title"></div>
@@ -10,7 +10,7 @@ Template that requires both a ``title`` and a ``4x3-large`` figure to be present
 </div>
 ```
 ***
-Template that requires a ``title`` figure, and _may_ have a ``4x3-large`` figure. If the source has several ``4x3-large`` figures, the first one is used:
+Template that requires a ``title`` figure, and _may_ have a ``4x3-large`` figure.
 ```xml
 <div data-map="article" class="alf-template" data-name="Test 2" data-media="(min-width: 1024px) and (min-height: 748px)">
     <div class="alf-container" data-map="title"></div>
@@ -18,7 +18,7 @@ Template that requires a ``title`` figure, and _may_ have a ``4x3-large`` figure
 </div>
 ```
 ***
-Template that requires a ``title`` figure, and _may_ have an ``excerpt`` figure and one or more ``4x3-large`` figures. All ``4x3-large`` figures are displayed wherever they appear in the text:
+Template that requires a ``title`` figure, and _may_ have an ``excerpt`` figure and one or more ``4x3-large`` figures. All ``4x3-large`` figures are displayed wherever they appear in the original text since they are displayed as inline figures in an ``alf-region``:
 ```xml
 <div data-map="article" class="alf-template" data-name="Test 3" data-media="(min-width: 1024px) and (min-height: 748px)">
     <div class="alf-container" data-map="title"></div>
