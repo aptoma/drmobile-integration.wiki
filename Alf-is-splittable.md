@@ -14,7 +14,7 @@ The content in the first ``<div>`` will flow in an ``alf-region``, and the secon
 </div>
 ```
 ***
-The content in the first div will flow in an ``alf-region``, and the content overflowing the current region from the second div wil be moved to the next available region.
+The content in the first ``<div>`` will flow in an ``alf-region``, and the content overflowing the current region from the second ``<div>`` will be moved to the next available region.
 ```html
 <div>
    This is a really, really, really, really long text and will fill out most of a region.
