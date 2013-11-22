@@ -4,7 +4,7 @@ Block content other than ``<p>``, ``<ul>`` and ``<ol>`` flowing in an ``alf-regi
 
 ## Examples
 
-The content in the first ``div`` will flow in an ``alf-region``, and the second ``div`` will be moved in its entirety to the next available region if the current region hasn't got enough room for it.
+The content in the first ``<div>`` will flow in an ``alf-region``, and the second ``<div>`` will be moved in its entirety to the next available region if the current region hasn't got enough room for it.
 ```html
 <div>
    This is a really, really, really, really long text and will fill out most of a region.
