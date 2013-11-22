@@ -1,4 +1,6 @@
-Content flowing in an ``alf-region`` is splittable by default. This means that the content will be split over to the next region whenever the current region is filled to its limit, even if there's not a natural break in the content. If you want to force content not to be split over several regions, you may set the ``alf-is-non-splittable`` class on the element in question.
+Block content of the types ``<p>``, ``<ul>`` and ``<ol>`` flowing in an ``alf-region`` are splittable by default. This means that the content will be split over to the next region whenever the current region is filled to its limit, even if there's not a natural break in the content. If you want to force content not to be split over several regions, you may set the ``alf-is-non-splittable`` class on the element(s) in question.
+
+See also [[alf-is-splittable|Alf-is-splittable]].
 
 >This feature should be used with caution! If there's no room in any ``alf-region`` in any of the available templates for the entire content specified as ``alf-is-non-splittable``, no further content will be displayed in any regions.
 
