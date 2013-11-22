@@ -1,6 +1,6 @@
 >See also ``[[alf-is-non-splittable|Alf-is-non-splittable]]``.
 
-Block content other than ``<p>``, ``<ul>`` and ``<ol>`` flowing in an ``alf-region`` are non-splittable by default. This means that the content will not be displayed unless there's room for the entire content in a single region. If you want to allow content to be split over several regions, you may set the ``alf-is-splittable`` class on the element(s) in question.
+Block content other than ``<p>``, ``<ul>`` and ``<ol>`` flowing in an ``alf-region`` are non-splittable by default. This means that the block element will not be displayed unless there's room for the entire content in a single region. If you want to allow content to be split over several regions, you may set the ``alf-is-splittable`` class on the element(s) in question.
 
 ## Examples
 
