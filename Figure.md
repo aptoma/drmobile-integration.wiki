@@ -33,8 +33,9 @@ An image with variations (large and small) of the same element.
 
 All `<img>` tags should use `data-src` and optionally `data-src-2x` instead of using `src`.
 This is to prevent accidentally loading images that are not in use. ALF will also detect the **device pixel ratio** and pick the appropriate image (retina or not).
+They also need **width/height** attributes to ensure the calculations in the resulting layout will be correct.
 
-Other than images, the markup inside each of these elements is entirely up to you. E.g. you could add a div containing the image caption.
+Other than the `<img>` tag, the markup inside each of these elements is entirely up to you. E.g. you could add a div containing the image caption.
 
 ```html
 <figure>
@@ -46,3 +47,17 @@ Other than images, the markup inside each of these elements is entirely up to yo
     <!-- ... -->
 </figure>
 ```
+
+## Best practices for mapping images
+
+You are free to give images the mapping you want, but we recommend including some indicator about the orientation/cropping of the image and the size.
+A good way of doing this is using `{orientation}-{size}`.
+
+Examples:
+ * 4x3-large, 4x3-small
+ * 16x9-large, 16x9-small
+ * 1x1-large, 1x1-small
+ * portrait-large, portrait-small (for images that don't fit a common cropping)
+ * landscape-large, landscape-small (for images that don't fit a common cropping)
+
+By doing this it will be a lot easier to design templates (especially column-based), since they now can target images with different orientations.
