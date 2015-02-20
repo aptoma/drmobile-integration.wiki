@@ -53,7 +53,7 @@ Example format for CST: "ddd, DD MMM YYYY HH:mm:ss +0100"
 {
     // In the `contents` object you can send any data you'd like.
     // Everything here will be indexed and available through the DrMobile API
-    // The only required field is `source` which contains the ALF-XML of the article
+    // The only required field is `source` which contains the HTML of the article (used by [ALF](https://github.com/aptoma/drmobile-integration/wiki/Glossary))
     "contents": {
         "source": "<article>....</article>",
         "title": "...",
@@ -75,72 +75,62 @@ This is an example of the article HTML that needs to be present in `contents.sou
 For the sake of this example, we've only included parts of this article.
 
 ```html
-<article class="template-article-default section-reportasje" data-map="article">
-    <figure class="alf-is-optional">
-        <span data-map="section">Reportasje</span>
+<article class="template-article-default section-featured" data-map="article article-type-default">
+    <figure>
+        <span data-map="section">Featured</span>
     </figure>
     <figure>
         <header data-map="title">
-             <h1>- Det er altfor mye dop</h1>
-        </header>
+            <h1>The Meaning Of Sunrise</h1> </header>
     </figure>
     <figure>
         <header data-map="excerpt">
-            <p>TRONDHEIM (VG): Odd Berg (89) var en av landets beste syklister på 1950-tallet. Nå gidder han ikke se sykkel på TV lenger.</p>
+            <p>Sunrise or sun up is the instant at which the upper edge of the sun appears on the horizon in the morning.</p>
         </header>
     </figure>
     <figure>
-        <div data-map="byline">Av Øystein Lie</div>
+        <div data-map="byline">Av Peter Rudolfsen</div>
     </figure>
     <figure>
         <div class="media-element" data-map="4x3-large">
-            <img width="1024" height="768" data-src="http://touch.vg.no/out/images/article/2012/11/10/20298161/1/box-1024x768/225064.jpg" data-src-2x="http://touch.vg.no/out/images/article/2012/11/10/20298161/1/box-2048x1536/225064.jpg" />
-            <div class="alf-is-removable overlay overlay-bottom overlay-caption">GRUSER REKORDEN. Odd Berg setter norsk rekord på en kilometer på bane i Trondheim i 1952. Tiden ble 1.18.8 – på grus! Foto: PRIVAT.</div>
-        </div>
-        <div class="media-element" data-map="4x3-large-media-only">
-            <img width="1024" height="768" data-src="http://touch.vg.no/out/images/article/2012/11/10/20298161/1/box-1024x768/225064.jpg" data-src-2x="http://touch.vg.no/out/images/article/2012/11/10/20298161/1/box-2048x1536/225064.jpg" />
+            <img width="1024" height="767" data-src="http://drp-dev.aptoma.no/out/images/article/2014/01/17/20541166/1/box-1024x768/169792.jpg" data-src-2x="http://drp-dev.aptoma.no/out/images/article/2014/01/17/20541166/1/box-2048x1536/169792.jpg">
+            <div class="alf-is-removable overlay overlay-bottom overlay-caption">
+                <p>Get up before sunrise and wear warm clothes, especially if you are not usually the one who gets up early in the morning.</p>
+            </div>
         </div>
         <div class="media-element" data-map="4x3-small">
-            <img width="460" height="345" data-src="http://touch.vg.no/out/images/article/2012/11/10/20298161/1/box-460x748/225064.jpg" data-src-2x="http://touch.vg.no/out/images/article/2012/11/10/20298161/1/box-920x1496/225064.jpg" />
-            <div class="alf-is-removable overlay overlay-bottom overlay-caption">GRUSER REKORDEN. Odd Berg setter norsk rekord på en kilometer på bane i Trondheim i 1952. Tiden ble 1.18.8 – på grus! Foto: PRIVAT.</div>
-        </div>
-        <div class="media-element" data-map="4x3-small-media-only">
-            <img width="460" height="345" data-src="http://touch.vg.no/out/images/article/2012/11/10/20298161/1/box-460x748/225064.jpg" data-src-2x="http://touch.vg.no/out/images/article/2012/11/10/20298161/1/box-920x1496/225064.jpg" />
+            <img width="460" height="345" data-src="http://drp-dev.aptoma.no/out/images/article/2014/01/17/20541166/1/box-460x748/169792.jpg" data-src-2x="http://drp-dev.aptoma.no/out/images/article/2014/01/17/20541166/1/box-920x1496/169792.jpg" />
+            <div class="alf-is-removable overlay overlay-bottom overlay-caption">
+                <p>Get up before sunrise and wear warm clothes, especially if you are not usually the one who gets up early in the morning.</p>
+            </div>
         </div>
     </figure>
-    <p>Hjemme i stuen på Ranheim utenfor Trondheim sitter en av landets beste syklister på 1950-tallet, Odd Berg (89), og rister oppgitt på hodet.</p>
-    <p>– Det er avskyelig at sykkelsporten er blitt slik. Jeg har mistet lysten til å se på sykkelritt på TV. Det virker som de som sykler i dag ikke er glad i sporten, bare i penger, sier Berg.</p>
-    <p>For det er sannelig ikke lett å være syklist om dagen. Amerikanske dopingmyndigheter har fratatt Lance Armstrong alle syv gullmedaljer i Tour de France, samt alle premier og pengepremier fra høsten 1998. Vi vil aldri få se Armstrong på et sykkelsete
-        igjen.</p>
-    <p>– Det vil jeg ikke spekulere i, svarer Berg kort.</p>
-    <p><strong>RØDE OG GULE PILLER:</strong> Det kan likevel hende han fikk dop i seg ufrivillig under det årlige svenske seksdagers sykkelrittet som han deltok i flere ganger, men han tror ikke det.</p>
-    <p>Berg syklet vanligvis på en norsk Diamant-sykkel, men fikk beskjed om å støtte en av de svenske sykkelfabrikantene Monark eller Crescent, hvis ikke kom han til å bli kastet i grøfta etter hundre meter. Etter mye om og men gikk han for Monark. Da ble
-        han også innlemmet i Monarks team.</p>
-    <p>– Alle som syklet for dem fikk utstyret de skulle ha, og før hvert ritt fikk rytterne hvert sitt pillesett. Røde piller skulle tas etter fem mil, gule etter ti mil, nye piller etter 15 mil – og så drikke cola like før spurten tok til, sier Berg.</p>
-    <p><em>– Merket du at det var dop?</em>
+    <p>
+        <a href="https://www.flickr.com/search/?q=sunrise">Sunrise indicates a new beginning</a>, a fresh start. It is something to admire and has inspired many. The sunrise brings brightness into life and inspires people to start the day with energy and intensity. It gives us immense pleasure and joy. Whenever you come across a scenic, beautiful sunrise you cannot suppress a heavy sigh of happiness. The beauty of nature overshadows any sorrows, awakening nothing but cheerful thoughts. Nature, in the form of the sunrise, plays the role of magician. View the sight of the sunrise to enjoy its beauty. it is an awe-inspiring and spectacular sight. Often individuals out of pure laziness, or similar affliction, do not take the time to witness nature unveiled.
     </p>
+    <p>Couples should especially not miss the fantastic panorama of the sunrise. As couples, you are company for one another and can enjoy the view even more. Each of you bears witness to the stunned silence of the other as the burning ball of the sun appears, like magic, from somewhere hidden beyond the horizon. Viewing the sunrise together can be a great date idea also. Something about the beauty of the shared sunrise my help you with that special someone.</p>
+    <p>Get up before sunrise and wear warm clothes, especially if you are not usually the one who gets up early in the morning. Grab some hot coffee or tea to a point where you both can sit and take pleasure in the cinematic sunrise. It is something unique and rare that gives you a deep rooted feeling of pleasure. You might feel a kind of excitement that you have never felt before, exciting as well as inspirational. The beautiful scenery inspires you to begin the day afresh with renewed energy and intensity. A sunrise gives us immense pleasure and joy.</p>
+    <p>One cannot help but wonder at the implication to all living creatures, but especially to humans. It seems that it is only people that need to understand what the sunrise is indicating. Nature in all its forms does signify something or other. Nature is a source of both entertainment and education. It indicates that one can start afresh, that there is still hope in life, even when all around you is gloom. Perhaps that explains the numerous souls scattered along the beach each morning, drawn to the light.</p>
+    <blockquote>A sunrise gives us immense pleasure and joy.</blockquote>
+    <figure>
+        <div class="media-element" data-map="16x9-large">
+            <img width="1024" height="575" data-src="http://drp-dev.aptoma.no/out/images/article/2014/01/17/20541167/1/box-1024x768/169820.jpg" data-src-2x="http://drp-dev.aptoma.no/out/images/article/2014/01/17/20541167/1/box-2048x1536/169820.jpg">
+            <div class="alf-is-removable overlay overlay-bottom overlay-caption">Denali National Park in autumn, Alaska, USA, North America. Foto: Christian Vorhofer / Age Fotosto</div>
+        </div>
+        <div class="media-element" data-map="16x9-small">
+            <img width="460" height="258" data-src="http://drp-dev.aptoma.no/out/images/article/2014/01/17/20541167/1/box-460x748/169820.jpg" data-src-2x="http://drp-dev.aptoma.no/out/images/article/2014/01/17/20541167/1/box-920x1496/169820.jpg">
+            <div class="alf-is-removable overlay overlay-bottom overlay-caption">Denali National Park in autumn, Alaska, USA, North America. Foto: Christian Vorhofer / Age Fotosto</div>
+        </div>
+    </figure>
+    <p>Each morning that I am able, I get up early and dress according to the weather. Checking the Weather Channel is a great idea before heading out to the beach. It is very windy at the beach usually and that can make a cool morning seem downright cold, especially when the northeast wind is blowing. Walking the dog has its advantages in that I am already getting exercise and she enjoys it also. We eventually make our way to the beach, her to run, me to take pictures. She is very patient, waiting for me to capture a scenic photograph before galloping off again down the beach. I have gotten used to taking the camera no matter whatthe weather, as you never know when the clouds will move and the sun will rise up behind them. The clouds themselves add to the beauty of the sunrise, sometimes fluffy and sometimes wispy. Get out and get some exercise and witness the beauty of the sunrise. Discover your very own meaning.always beautiful.</p>
     <figure>
         <div class="media-element" data-map="3x4-large">
-            <img width="576" height="768" data-src="http://touch.vg.no/out/images/article/2012/11/10/20298162/1/box-1024x768/225065.jpg" data-src-2x="http://touch.vg.no/out/images/article/2012/11/10/20298162/1/box-2048x1536/225065.jpg" />
-            <div class="alf-is-removable overlay overlay-bottom overlay-caption">FETE LÅR: Odd Berg i Hortensrittet (nå Roserittet) på midten av 1950-tallet. Foto: PRIVAT.</div>
-        </div>
-        <div class="media-element" data-map="3x4-large-media-only">
-            <img width="576" height="768" data-src="http://touch.vg.no/out/images/article/2012/11/10/20298162/1/box-1024x768/225065.jpg" data-src-2x="http://touch.vg.no/out/images/article/2012/11/10/20298162/1/box-2048x1536/225065.jpg" />
-        </div>
-        <div class="media-element" data-map="3x4-small">
-            <img width="460" height="613" data-src="http://touch.vg.no/out/images/article/2012/11/10/20298162/1/box-460x748/225065.jpg" data-src-2x="http://touch.vg.no/out/images/article/2012/11/10/20298162/1/box-920x1496/225065.jpg" />
-            <div class="alf-is-removable overlay overlay-bottom overlay-caption">FETE LÅR: Odd Berg i Hortensrittet (nå Roserittet) på midten av 1950-tallet. Foto: PRIVAT.</div>
+            <img width="576" height="768" data-src="http://drp-dev.aptoma.no/out/images/article/2014/05/12/20549258/1/box-1024x768/5105818154_79758c4e7c_o.jpg" data-src-2x="http://drp-dev.aptoma.no/out/images/article/2014/05/12/20549258/1/box-2048x1536/5105818154_79758c4e7c_o.jpg">
         </div>
         <div class="media-element" data-map="3x4-small-media-only">
-            <img width="460" height="613" data-src="http://touch.vg.no/out/images/article/2012/11/10/20298162/1/box-460x748/225065.jpg" data-src-2x="http://touch.vg.no/out/images/article/2012/11/10/20298162/1/box-920x1496/225065.jpg" />
+            <img width="460" height="613" data-src="http://drp-dev.aptoma.no/out/images/article/2014/05/12/20549258/1/box-460x748/5105818154_79758c4e7c_o.jpg" data-src-2x="http://drp-dev.aptoma.no/out/images/article/2014/05/12/20549258/1/box-920x1496/5105818154_79758c4e7c_o.jpg">
         </div>
     </figure>
-    <p>– Nei, jeg merket ingen forskjell. Om det var dop, aner jeg ikke. Men jeg var nødt til å ta det, sier han i dag.</p>
-    <p>I utlandet opplevde han at syklister brukte skitne triks for å komme seg frem i feltet. En gang satt Berg i en klynge av syklister og tråkket for harde livet under det årlige Fredsrittet, som gikk fra Polens hovedstad Warszawa til Praha i Tsjekkia.</p>
-    <p>Like før spurten startet, fikk Berg en albue i kjeften av en tysker. Blodet silte og resten av feltet raste av sted. Hele kvelden satt han i tannlegestolen og pønsket ut en hevn. Dagen etter tråkket han side ved side med tyskeren. Og så, rett før feltet
-        skulle inn en port til et stadion og starte spurten, grep Berg sjansen. Han krysset like foran tyskeren, som stupte over bakhjulet hans. Tyskeren måtte løpe inn til mål, lenge etter at feltet hadde kommet inn.</p>
-    <p>– Morgenen etter kommer han bort til meg mens jeg spiste frokost. «Gode kamerat», sa han. Det var 1-1, og vi hadde skværet opp, forteller Berg og ler.</p>
-    <p><strong>LAURBÆRKRANS PÅ HAVET:</strong> Selv om det kanskje var lite doping i norsk sykkel på 1950-tallet, var det nok av kameraderi, ifølge Berg.</p>
 </article>
 ```
 
