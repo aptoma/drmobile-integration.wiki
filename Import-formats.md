@@ -16,8 +16,13 @@ Each import source in LayoutPreview supports three different URLs:
 ## List import format
 
 Content from the list and author URLs must adhere to the structure below.  
-Both `created` and `modified` follows the [RFC 2822 Date and Time Specification](http://tools.ietf.org/html/rfc2822#page-14)  
-Example format for CST: "ddd, DD MMM YYYY HH:mm:ss +0100"
+
+The fields `created` and `modified` follows either the [RFC 2822](http://tools.ietf.org/html/rfc2822#page-14) or [ISO-8601](http://www.iso.org/iso/home/standards/iso8601.htm) date and time standard.
+
+Example format for GMT:
+ * RFC 2822: *Mon, 25 Feb 2013 23:59:14 +0000*
+ * ISO-8601: *2013-02-25T23:59:14+00:00* or *2013-02-25T23:59:14Z*
+
 
 ```javascript
 [
