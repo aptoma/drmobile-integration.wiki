@@ -145,4 +145,7 @@ An article is broken down into two types of elements:
  * [Figures](Figure) which are placed inside [containers](Container)
  * [Blocks](Block) which are placed inside [regions](Region)
 
+Figures should have a `data-map` attribute on them so they can be targeted by your templates.
+[Read more about recommendations for mapping content](Mapping content)
+
 [Read more about building templates](Building-templates)
