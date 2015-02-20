@@ -54,10 +54,10 @@ You are free to give images the mapping you want, but we recommend including som
 A good way of doing this is using `{orientation}-{size}`.
 
 Examples:
- * 4x3-large, 4x3-small
- * 16x9-large, 16x9-small
- * 1x1-large, 1x1-small
- * portrait-large, portrait-small (for images that don't fit a common cropping)
- * landscape-large, landscape-small (for images that don't fit a common cropping)
+ * `4x3-large`, `4x3-small`
+ * `16x9-large`, `16x9-small`
+ * `1x1-large`, `1x1-small`
+ * `portrait-large`, `portrait-small` (for images that don't fit a common cropping)
+ * `landscape-large`, `landscape-small` (for images that don't fit a common cropping)
 
 By doing this it will be a lot easier to design templates (especially column-based), since they now can target images with different orientations.
